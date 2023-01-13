@@ -1,8 +1,8 @@
 The below are the docker commands to start the postgres database in interactive shell using psql.
 
 
-      > docker run -itd --name <container-name> -e POSTGRES_USER=<name> -e POSTGRES_PASSWORD=<password> -d postgres:latest
-      eg: docker run -itd --name panoramic-trekking-pg -e POSTGRES_USER=panoramic -e POSTGRES_PASSWORD=mysecretpassword -d postgres:latest
+    > docker run -itd --name <container-name> -e POSTGRES_USER=<name> -e POSTGRES_PASSWORD=<password> -d postgres:latest
+    eg: docker run -itd --name panoramic-trekking-pg -e POSTGRES_USER=panoramic -e POSTGRES_PASSWORD=mysecretpassword -d postgres:latest
 
 The above command pulls the latest image of postgres database.
 <br>Creates a container for postgres db and names the container panoramic.
