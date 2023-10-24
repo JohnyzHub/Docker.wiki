@@ -17,7 +17,7 @@ Mount the var/lib to a container. In this case, we are using alpine container
 
 List the contents inside the docker system. This is the place docker keeps all its internal details
 
-![image](https://github.com/JohnyzHub/Docker/assets/17306379/c2f214e6-e311-42ea-bd4f-003631af98a8)
+![image](https://github.com/JohnyzHub/Docker/assets/17306379/a233d396-055d-4262-8e95-53bddaf6dc7a)
 
 List the containers
 
