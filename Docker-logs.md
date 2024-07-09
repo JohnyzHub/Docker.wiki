@@ -13,9 +13,17 @@ However, the other option is to navigate to the log file exists inside the conta
 
 Mount the var/lib to a container. In this case, we are using alpine container
 
+`
+sudo docker run -it -v /var/lib/docker:/var/lib/docker alpine sh
+`
+
 ![image](https://github.com/JohnyzHub/Docker/assets/17306379/0a541812-f141-4c8b-9368-123cfbca90e9)
 
 List the contents inside the docker system. This is the place docker keeps all its internal details
+
+`
+ls /var/lib/docker/containers
+`
 
 ![image](https://github.com/JohnyzHub/Docker/assets/17306379/a233d396-055d-4262-8e95-53bddaf6dc7a)
 
@@ -31,6 +39,6 @@ The file with extension .log contains all the logs belong to that container. We 
 
 ![image](https://github.com/JohnyzHub/Docker/assets/17306379/e6bdd58b-c6d4-46cb-b83b-3bceb3990df0)
 
-
+Finally, we can exit this interactive shell using the 'exit' command.
 
 
