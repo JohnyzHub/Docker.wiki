@@ -1,4 +1,4 @@
-#### 1. List IP Address
+#### List IP Address
 
 TO list the ip address of all the running docker containers:
 
@@ -22,11 +22,45 @@ docker ps -q | ForEach-Object {
 
 This command displayed the currently running `minikube` container along with it's ip address.
 
-#### 2. Container shell mode
+#### Container shell mode
 
 To enter into the container shell mode, and execute the command:
 
 ```
 docker exec -it <container id> sh
 ```
-we can execute the commands like `hostname` or `pid` from the shell command window.
+we can execute the commands like `hostname` or `ps` from the shell command window.
+
+### Remove images
+
+Delete dangling images
+
+```
+docker image prune
+```
+
+Delete all images
+
+```
+docker rmi $(docker images -q)
+```
+
+#### Remove all containers
+
+stop all containers
+```
+docker stop $(docker ps -aq)
+```
+
+remove all containers
+```
+docker rm -f $(docker ps -aq)
+```
+
+#### Create cron job on linux machine
+
+On Linux based systems, 
+* Add a shell script file `cleanup-script.sh` with the command `docker image prune`
+* Open the crontab editor by running `crontab -e`
+* Add a line to schedule the cleanup job to run daily at midnight (adjust as needed):
+     ```0 0 * * * /path/to/your/cleanup-script.sh```
